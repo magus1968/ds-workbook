@@ -1,0 +1,21 @@
+version: 1
+project:
+  toc:
+    # Главная страница вашей книги
+    - file: docs/intro.md
+
+    # Раздел 24 (Один элемент меню: тире ТОЛЬКО у первой строчки)
+    - title: "24 Метрики классификации"
+      file: docs/ch/24_metrics/24-0_metrics_intro.ipynb
+      children:
+        - file: docs/ch/24_metrics/24-1_metrics_introduction.ipynb
+        - file: docs/ch/24_metrics/24-2_vanity_metrics.ipynb
+        - file: docs/ch/24_metrics/24-3_healthy_metrics.ipynb
+        - file: docs/ch/24_metrics/24-4_test.ipynb
+    # - title: "25 Маркетинговые метрики"
+      # file: docs/ch/24_metrics/24-0_metrics_intro.ipynb
+      # children:
+        # - file: docs/ch/25_marketing_analytics/
+        # - file: docs/ch/25_marketing_analytics/
+        # - file: docs/ch/25_marketing_analytics/
+        # - file: docs/ch/25_marketing_analytics/
