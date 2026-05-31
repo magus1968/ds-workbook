@@ -1,26 +1,54 @@
-# Introduction
+# Конспект курса Введение в Data Science
 
-I am a book about ... something! Wikipedia has [information about books](wiki:book): hover over the link for more information.
+## Начало
+
+При изучении курса Data Analist в Skillbox я сразу начал структурировать учебные файлы по папкам. Потому что пробежаться по тексту в файле и найти нужную инфу гораздо быстрее чем искать эту инфу в видеоуроке.
+
+:::{figure} media/structure-folders.png
+
+Каждая папка – отдельный модуль.
+:::
+
+Однако, к 8 или 9 модулю стало ясно что такой подход не айс: потому что тупо не помнишь в каком файле искать и приходится открывать несколько файлов в которых вроде бы должна быть нужная инфа.
+
+---
+
+## Идея
+
+В этот момент приходит идея: **а что если вести все уроки в одном файле .ipytn** ?
+
+:::{figure} media/workbook.png
+
+$\checkmark$ Подсказка: ПКМ по скрину –> Открыть картинку в новой вкладке
+:::
+
+- [x] Справа вся структура как в папках: **Модуль** / **Урок** 
+- [x] Причем к урокам добавил: промежуточные **Практики**, **Тесты**, **Вопросы** для собеседования и **Финальные задания**
+- [x] Попутно прокачал [Markdown](https://learn.microsoft.com/ru-ru/contribute/content/markdown-reference) и [LaTeX](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
 
 % An admonition containing a note
-:::{note}
-Books are usually written on paper ... But Jupyter Book can create _websites_!
+:::{note} Вся инфа в одном месте!
+Можно по структуре искать или пролистывать (как книгу) без необходимости открытия множества файлов. Причем добавление практик и финальных заданий ускорило поиск инфы для выполнения следующих заданий.
 :::
 
-If you sold 100 books at \$10 per book, you'd have \$1000 dollars according to [](#eq:book). If instead you publish your Jupyter Book to the web for free, you'd have \$0 dollars!
+Всё было прекрасно пока не пришлось воспользоваться стареньким ноутом. Пожалуй стоит сказать, что файлы я хранил в Dropbox – чтобы была возможность продолжить учебу в любой момент: с домашнего компа или с рабочего или в выходной на даче с ноута.
 
-% An arbitrary math equation
-:::{math}
-:name: eq:book
+На 15-м Модуле ноут отказался открывать файл Jupyter Notebook: так я узнал, что большой файл .ipynb – это не дело. Позже на домашнем компе я конечно сделал копию в которой запустил `Clear Outputs of All Cells`. После этого ноут с файлом справился. Но это, как понимает читатель, был костыль.
 
-x \times y = z
-:::
+    ОК, решил я: значит на даче учеба отменяется. Компы файл тянут и славно.
 
-Sometimes when reading it is helpful to foster a _tranquil_ environment. The image in [](#fig:mountains) would be a perfect spot!
+В какой-то момент я отвлекся от Data Science и решил наконец посмотреть а что собственно в курсе Data Analyst?
 
 % A figure of a photograph of some mountains, followed by a caption
-:::{figure} https://github.com/rowanc1/pics/blob/main/mountains.png?raw=true
-:label: fig:mountains
+:::{figure} media/my-skillbox.png
 
-A photograph of some beautiful mountains to look at whilst reading.
+Так выглядел курс на момент зарождения новой идеи
+:::
+
+Прошел 4 Модуля: практически одна теория – вобщем текст. Использовать для текста Jupyter Notebook как-то не захотелось и для курса Data Analyst стал использовать [Obsidian](https://obsidian.md/) – благо также синхронизируется через Dropbox и в Markdown я тому моменту уже преуспел.
+
+% Obsidian for Data Analyst
+:::{figure} media/obsidian.png
+
+Ещё один инструмент
 :::

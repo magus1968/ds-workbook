@@ -3,5 +3,6 @@
 - дублирует содержимое content/intro.md
 
 ```sh
-jupyter book start
+conda info --envs    # проверить в каком окружении
+jupyter book start   # запуск локального сайта
 ```

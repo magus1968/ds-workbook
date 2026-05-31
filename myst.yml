@@ -7,10 +7,10 @@ project:
   keywords:
     - jupyter-book
     - data-science
-  authors:
-    - name: magus1968
-      url: https://github.io
-      github: magus1968
+  # authors:
+  #   - name: Алексей Смирнов
+  #     url: https://magus1968.github.io/Portfolio/
+  #     github: magus1968
   
   github: magus1968/ds-workbook
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
@@ -23,8 +23,8 @@ site:
   template: book-theme
   # Добавили полезное действие (кнопку) в верхнюю панель сайта
   actions:
-    - title: GitHub Репозиторий
-      url: https://github.com
+    - title: Портфолио
+      url: https://magus1968.github.io/Portfolio/
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
