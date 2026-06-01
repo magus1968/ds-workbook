@@ -20,6 +20,7 @@ extends:
   - toc.yml
 
 site:
+  # template: article-theme
   template: book-theme
   # Добавили полезное действие (кнопку) в верхнюю панель сайта
   actions:
