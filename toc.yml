@@ -4,6 +4,15 @@ project:
     # Главная страница конспекта
     - file: docs/index.md
 
+    # Раздел 21 (Modeling)
+    - title: 21. Modeling
+      file: docs/ch/21_modeling/21-0_modeling_intro.ipynb
+      children:
+        - file: docs/ch/21_modeling/21-1_modeling_what_is_it.ipynb
+        # - file: docs/ch/21_modeling/
+        # - file: docs/ch/21_modeling/
+        - file: docs/ch/21_modeling/21-4_statistical_criteria.ipynb
+
     # Раздел 24 (Метрики)
     - title: 24. Метрики
       file: docs/ch/24_metrics/24-0_metrics_intro.ipynb
